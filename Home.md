@@ -1,4 +1,4 @@
 Welcome to the LodView wiki!
 
 ## configuring
-* [[fast configuration]] (apache and tomcat)
+* [[how to: install and configure (fast method)]]
