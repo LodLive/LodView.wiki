@@ -1,3 +1,7 @@
+#### Nexa Center for Internet & Society - Politecnico di Torino
+* project main site: http://nexa.polito.it/iodd2015
+* example resource: http://community-dati-piemonte-it.nexacenter.org/id/musei/60/html
+
 #### Italian Chamber of Deputies
 * project main site: http://dati.camera.it
 * example resource: http://dati.camera.it/ocd/persona.rdf/pr2429
