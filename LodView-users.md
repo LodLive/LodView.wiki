@@ -1,3 +1,7 @@
+#### Linked Jazz
+* project main site: https://linkedjazz.org/
+* example resource: http://linkedjazz.org/resource/Mary_Lou_Williams 
+
 #### Nexa Center for Internet & Society - Politecnico di Torino
 * project main site: http://nexa.polito.it/iodd2015
 * example resource: http://community-dati-piemonte-it.nexacenter.org/id/musei/60/html
