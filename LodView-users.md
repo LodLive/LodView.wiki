@@ -17,3 +17,9 @@
 #### ReLoad project (Repository for Linked open archival data) 
 * project main site: http://labs.regesta.com/progettoReload/en/
 * example resource: http://lod.xdams.org/reload/oad/uod/IT-ACS-AS0002-0000001
+
+#### A very important Italian Cultural Institute
+* coming soon, still top secret
+
+#### A very important Italian Research Institute
+* coming soon, still top secret
