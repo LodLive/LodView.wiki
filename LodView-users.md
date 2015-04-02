@@ -1,3 +1,7 @@
+#### Mipaaf - Italian Ministry of Agricultural, Food and Forestry Policies
+* project main site: https://www.politicheagricole.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/6991
+* example resource: https://www.politicheagricole.it/opendata/data/agrometeo/stazione/00199
+
 #### Linked Jazz
 * project main site: https://linkedjazz.org/
 * example resource: http://linkedjazz.org/resource/Mary_Lou_Williams 
