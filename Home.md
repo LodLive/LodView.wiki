@@ -7,3 +7,6 @@ Welcome to the LodView wiki!
 
 ## who is using it
 * [[LodView users]]
+
+## challanges and prizes
+* [[LodView @ LodLam2015 | lodlam-2015]]
