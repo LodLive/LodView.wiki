@@ -9,4 +9,4 @@ Welcome to the LodView wiki!
 * [[LodView users]]
 
 ## challanges and prizes
-* [[LodView @ LodLam2015 | LodLam-Summit-2015]]
+* [[LodView @ LodLam Summit 2015 | LodLam-Summit-2015]]
