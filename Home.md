@@ -2,6 +2,7 @@ Welcome to the LodView wiki!
 
 ## configuring
 * [[how to: install and configure|how to: install and configure (fast method)]] (fast method)
+* [[how to: clone the source into eclipse STS]] (and try out your configuration)
 * [[how to: populate info tooltip]] (for a better user experience)
 * [[how to: manage interface colors]] (for a great look and feel)
 
