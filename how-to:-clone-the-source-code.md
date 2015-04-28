@@ -1,3 +1,5 @@
+and use it in eclipse STS
+---------------------
 #### download eclipse STS
 get your platform version at  
 
