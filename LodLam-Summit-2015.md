@@ -3,7 +3,7 @@ LodView in a few words
 =======
 LodView is a brand new software released in december 2014 to help the Semantic Web spreading and to help developers and users in publishing data according to the W3C recommendations. 
 
-LodView is an open source IRI dereferencerer but also a web site ready to use. 
+LodView is an open source IRI dereferencer but also a web site ready to use. 
 
 It gives Linked Data a new shape and is intended as a present for enthusiastic Semantic Web users built by even more enthusiastic ones.
 
