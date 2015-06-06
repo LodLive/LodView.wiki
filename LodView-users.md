@@ -1,3 +1,7 @@
+#### Dbpedia Italia - Italian Dbpedia Chapter
+* project main site: http://it.dbpedia.org
+* example resource: http://it.dbpedia.org/resource/Roma
+
 #### Mipaaf - Italian Ministry of Agricultural, Food and Forestry Policies
 * project main site: https://www.politicheagricole.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/6991
 * example resource: https://www.politicheagricole.it/opendata/data/agrometeo/stazione/00199
