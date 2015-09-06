@@ -1,3 +1,7 @@
+#### Universidade de Vigo
+* project main site: http://sli.uvigo.es/
+* example resource: http://sli.uvigo.es/dbpedia/lodview/Galicia
+
 #### Dbpedia Italia - Italian Dbpedia Chapter
 * project main site: http://it.dbpedia.org
 * example resource: http://it.dbpedia.org/resource/Roma
