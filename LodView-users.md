@@ -1,3 +1,9 @@
+#### International DBpedia Chapter
+working in progress!
+
+#### German Dbpedia Chapter
+working in progress!
+
 #### Universidade de Vigo
 * project main site: http://sli.uvigo.es/
 * example resource: http://sli.uvigo.es/dbpedia/lodview/Galicia
