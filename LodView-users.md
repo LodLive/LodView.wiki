@@ -1,3 +1,7 @@
+#### Koninklijke Bibliotheek | Nationale Bibliotheek van Nederland - National Library of Netherlands
+* project main site: https://data.kb.nl
+* example resource: http://lod.kb.nl/sgd/sgd_mpeg21_19701971_0002079_0023_image
+
 #### International DBpedia Chapter
 working in progress!
 
