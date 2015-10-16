@@ -1,5 +1,5 @@
 #### The FOOD (FOod in Open Data) project
-* project main site: http://wit.istc.cnr.it/stlab-lod/#food
+* project main site: http://etna.istc.cnr.it/food/
 * example resource: http://w3id.org/food/data/prodotto/vino-abruzzo-rosso
 
 #### Cubiss DataSpace
