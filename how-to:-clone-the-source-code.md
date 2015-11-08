@@ -16,7 +16,7 @@ get your platform version at
 select *file -> import* from the menu   
 into the form:
 * *select root directory* set: /path/To/The/Cloned/ProjectRoot/
-* *Projects* select "bygle-portal"
+* *Projects* select "lodview"
 * check *Copy project into workspace*
 * and *Finish*
 
