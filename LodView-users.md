@@ -1,3 +1,7 @@
+#### PreMOn (Predicate Model for Ontologies)
+* project main site: https://premon.fbk.eu/
+* example resource: http://premon.fbk.eu/resource/v-accessorize
+
 #### The FOOD (FOod in Open Data) project
 * project main site: http://etna.istc.cnr.it/food/
 * example resource: http://w3id.org/food/data/prodotto/vino-abruzzo-rosso
