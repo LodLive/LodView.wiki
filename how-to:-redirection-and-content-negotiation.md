@@ -43,8 +43,8 @@ _httpd.conf_
 
 ***
 ### use case 3 (current dbpedia configuration)
-* IRI http://data.example.com/resource/xxx
-* _expected behavior:_ 303 redirection to http://data.example.com/page/xxx for HTML and to http://data.example.com/data/xxx.rdf for data
+* IRI http://dbpedia.org/resource/xxx
+* _expected behavior:_ 303 redirection to http://dbpedia.org/page/xxx for HTML and to http://dbpedia.org/data/xxx.rdf for data
 * apache http server on port 80
 * apache tomcat on http://localhost:8180 
 * lodview webapp name /lodview
