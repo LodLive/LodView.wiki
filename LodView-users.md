@@ -1,3 +1,7 @@
+#### German Dbpedia Chapter
+* project main site: http://de.dbpedia.org
+* example resource: http://de.dbpedia.org/resource/Berlin
+
 #### PreMOn (Predicate Model for Ontologies)
 * project main site: https://premon.fbk.eu/
 * example resource: http://premon.fbk.eu/resource/v-accessorize
@@ -15,9 +19,6 @@
 * example resource: http://lod.kb.nl/sgd/sgd_mpeg21_19701971_0002079_0023_image
 
 #### International DBpedia Chapter
-working in progress!
-
-#### German Dbpedia Chapter
 working in progress!
 
 #### Universidade de Vigo
