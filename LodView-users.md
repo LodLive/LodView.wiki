@@ -1,3 +1,7 @@
+#### DBcloud
+* project main site: http://lod.fed4fire.eu
+* example resource: http://lod.fed4fire.eu/id/fokus.fraunhofer.de
+
 #### Vitis Catalana
 * project main site: http://data.vitiscatalana.cat
 * example resource: http://data.vitiscatalana.cat/id/citation/f33e889d-9493-4f1b-9985-7ac560267d79
