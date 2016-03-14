@@ -1,3 +1,7 @@
+#### Fuzzy Insights
+* project main site: http://fuzzyinsights.com/
+* example resource: http://lod.fuzzyinsights.com/author/mohammad-saniee-abadeh
+
 #### DBcloud
 * project main site: http://lod.fed4fire.eu
 * example resource: http://lod.fed4fire.eu/id/fokus.fraunhofer.de
