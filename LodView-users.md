@@ -1,3 +1,7 @@
+#### The Italian National Institute for Environmental Protection and Research - ISPRA
+* project main site: http://dati.isprambiente.it/
+* example resource: http://dati.isprambiente.it/id/buoy/ron/palermo-09
+
 #### Fuzzy Insights
 * project main site: http://fuzzyinsights.com/
 * example resource: http://lod.fuzzyinsights.com/author/mohammad-saniee-abadeh
@@ -66,7 +70,4 @@ working in progress!
 * example resource: http://lod.xdams.org/reload/oad/uod/IT-ACS-AS0002-0000001
 
 #### A very important Italian Cultural Institute
-* coming soon, still top secret
-
-#### A very important Italian Research Institute
 * coming soon, still top secret
