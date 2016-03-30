@@ -1,3 +1,7 @@
+#### Idioms
+* project main site: http://lid.aksw.org/
+* example resource: http://lid.aksw.org/pt/matar_dois_coelhos_com_uma_cajadada_so
+
 #### The Italian National Institute for Environmental Protection and Research - ISPRA
 * project main site: http://dati.isprambiente.it/
 * example resource: http://dati.isprambiente.it/id/buoy/ron/palermo-09
