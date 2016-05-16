@@ -26,4 +26,4 @@ or better
     ProxyPass /id ajp://localhost:8009/lodview
     
 ## very important
-don't forget to add URIencoding="UTF-8" to your tomcat 8080 connector (or url-charset="UTF-8" to your WildFly http-listener) if you are going to publish IRI like http://data.example.com/id/città
+don't forget to add URIEnconding="UTF-8" to your tomcat 8080 connector (or url-charset="UTF-8" to your WildFly http-listener) if you are going to publish IRI like http://data.example.com/id/città
