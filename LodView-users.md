@@ -1,3 +1,7 @@
+#### Regionaal Archief Nijmegen
+* project main site: http://www.vierdaagselod.nl/
+* example resource: http://vierdaagselod.nl/lod/id/F40004
+
 #### Idioms
 * project main site: http://lid.aksw.org/
 * example resource: http://lid.aksw.org/pt/matar_dois_coelhos_com_uma_cajadada_so
