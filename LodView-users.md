@@ -6,6 +6,10 @@
 * project main site: http://dati.emilia-romagna.it/id/ibc/website
 * example resource: http://dati.emilia-romagna.it/id/ibc/IT-ER-PC002
 
+#### Intesa Sanpaolo Bank Historical Archive
+* project main site: http://lod.xdams.org/archivio-intesasanpaolo/
+* example resource: http://lod.xdams.org/archivio-intesasanpaolo/c.rdf/1016
+
 #### Idioms
 * project main site: http://lid.aksw.org/
 * example resource: http://lid.aksw.org/pt/matar_dois_coelhos_com_uma_cajadada_so
