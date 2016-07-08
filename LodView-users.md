@@ -2,6 +2,10 @@
 * project main site: http://www.vierdaagselod.nl/
 * example resource: http://vierdaagselod.nl/lod/id/F40004
 
+#### The Istituto per i beni artistici, culturali e naturali (IBC) of the Region Emilia Romagna
+* project main site: http://dati.emilia-romagna.it/id/ibc/website
+* example resource: http://dati.emilia-romagna.it/id/ibc/IT-ER-PC002
+
 #### Idioms
 * project main site: http://lid.aksw.org/
 * example resource: http://lid.aksw.org/pt/matar_dois_coelhos_com_uma_cajadada_so
@@ -42,9 +46,6 @@
 * project main site: http://data.kb.nl
 * example resource: http://lod.kb.nl/sgd/sgd_mpeg21_19701971_0002079_0023_image
 
-#### International DBpedia Chapter
-working in progress!
-
 #### Universidade de Vigo
 * project main site: http://sli.uvigo.es/
 * example resource: http://sli.uvigo.es/dbpedia/lodview/Galicia
@@ -76,6 +77,3 @@ working in progress!
 #### ReLoad project (Repository for Linked open archival data) 
 * project main site: http://labs.regesta.com/progettoReload/en/
 * example resource: http://lod.xdams.org/reload/oad/uod/IT-ACS-AS0002-0000001
-
-#### A very important Italian Cultural Institute
-* coming soon, still top secret
