@@ -14,6 +14,10 @@
 * project main site: http://dati.isprambiente.it/
 * example resource: http://dati.isprambiente.it/id/buoy/ron/palermo-09
 
+#### Archivi dello Sviluppo Economico Territoriale - Central Archives of the State
+* project main site: http://ckan.acs.beniculturali.it/
+* example resource: http://aset.acs.beniculturali.it/id/OOPPA/opera/380Q-0000001308
+
 #### Fuzzy Insights
 * project main site: http://fuzzyinsights.com/
 * example resource: http://lod.fuzzyinsights.com/author/mohammad-saniee-abadeh
