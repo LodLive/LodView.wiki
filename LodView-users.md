@@ -1,3 +1,8 @@
+#### Opendata Umbria Region
+* project main site: http://dati.umbria.it
+* example resource: http://dati.umbria.it/risorsa/attrattori-it/117043
+
+
 #### Regionaal Archief Nijmegen
 * project main site: http://www.vierdaagselod.nl/
 * example resource: http://vierdaagselod.nl/lod/id/F40004
