@@ -1,7 +1,6 @@
 #### Opendata Umbria Region
 * project main site: http://dati.umbria.it
-* example resource: http://dati.umbria.it/risorsa/attrattori-it/117043
-
+* example resource: http://dati.umbria.it/risorsa/categoria/giano_dell'umbria
 
 #### Regionaal Archief Nijmegen
 * project main site: http://www.vierdaagselod.nl/
@@ -22,10 +21,6 @@
 #### The Italian National Institute for Environmental Protection and Research - ISPRA
 * project main site: http://dati.isprambiente.it/
 * example resource: http://dati.isprambiente.it/id/buoy/ron/palermo-09
-
-#### Region Umbria OpenData 
-* project main site: http://dati.umbria.it/
-* example resource: http://dati.umbria.it/risorsa/categoria/giano_dell'umbria
 
 #### Archivi dello Sviluppo Economico Territoriale - Central Archives of the State
 * project main site: http://ckan.acs.beniculturali.it/
