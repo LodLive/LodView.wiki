@@ -1,3 +1,7 @@
+#### Antonio Cederna Archive
+* project main site: http://dati.archiviocederna.it/archivio-cederna/website/html
+* example resource: http://dati.archiviocederna.it/archivio-cederna/article/it-ssba-rm-as00132-00934_13
+
 #### Opendata Umbria Region
 * project main site: http://dati.umbria.it
 * example resource: http://dati.umbria.it/risorsa/categoria/giano_dell'umbria
