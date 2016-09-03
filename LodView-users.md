@@ -1,3 +1,15 @@
+#### Villa I Tatti - The Harvard University Center for Italian Renaissance Studies
+* project main site: http://data.itatti.harvard.edu/resource/Help:Start
+* example resource: http://data.itatti.harvard.edu/id/florentinedrawings/001391H-Berenson
+
+#### City of Matera
+* project main site:  http://dati.comune.matera.it/lod/
+* example resource: http://dati.comune.matera.it/lod/resource/Annunziata_alla_Stradella
+
+#### OpenPuglia 
+* project main site: http://lod.openpuglia.org/
+* example resource: http://lod.openpuglia.org/sensor/Statte
+
 #### Zeri&LODE - Federico Zeri Foundation
 * project main site: http://data.fondazionezeri.unibo.it/
 * example resource: https://w3id.org/zericatalog/photo/113202
