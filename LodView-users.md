@@ -93,3 +93,7 @@
 #### ReLoad project (Repository for Linked open archival data) 
 * project main site: http://labs.regesta.com/progettoReload/en/
 * example resource: http://lod.xdams.org/reload/oad/uod/IT-ACS-AS0002-0000001
+
+#### Fondazione Federico Zeri, Università di Bologna
+* project main site: http://data.fondazionezeri.unibo.it/
+* example resource: http://data.fondazionezeri.unibo.it/id/photo/102769.html
