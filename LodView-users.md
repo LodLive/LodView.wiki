@@ -1,3 +1,7 @@
+#### Zeri&LODE - Federico Zeri Foundation
+* project main site: http://data.fondazionezeri.unibo.it/
+* example resource: https://w3id.org/zericatalog/photo/113202
+
 #### Antonio Cederna Archive
 * project main site: http://dati.archiviocederna.it/archivio-cederna/website/html
 * example resource: http://dati.archiviocederna.it/archivio-cederna/article/it-ssba-rm-as00132-00934_13
