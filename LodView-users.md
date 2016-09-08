@@ -1,3 +1,7 @@
+#### Corago LOD - Repertorio e archivio di libretti del melodramma italiano dal 1600 al 1900
+* project main site: http://corago.unibo.it
+* example resource: http://www.disit.org/corago/resource/BRANI/0000501673
+
 #### Villa I Tatti - The Harvard University Center for Italian Renaissance Studies
 * project main site: http://data.itatti.harvard.edu/resource/Help:Start
 * example resource: http://data.itatti.harvard.edu/id/florentinedrawings/001391H-Berenson
