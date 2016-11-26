@@ -1,3 +1,7 @@
+#### 33 - AKSW Research Group @ University of Leipzig
+* project main site: http://aksw.org
+* example resource: http://us.patents.aksw.org/lodview/07939221
+
 #### 32 - 101innovations - Innovations in Scholarly Communication
 * project main site: https://101innovations.wordpress.com
 * example resource: http://101innovations.tech/400-plus-tools/research-phase/9 
