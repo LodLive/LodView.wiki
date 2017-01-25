@@ -1,3 +1,7 @@
+#### 34 - Provincie Noord-Holland Data Lab
+* project main site: https://provincienh.github.io/
+* example resource: http://connecteddata.nl/begrip/Aardkundigmonument
+
 #### 33 - AKSW Research Group @ University of Leipzig
 * project main site: http://aksw.org
 * example resource: http://us.patents.aksw.org/lodview/07939221
