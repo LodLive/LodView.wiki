@@ -1,3 +1,7 @@
+#### 35 - Universität Leipzig - Semantic Network of Information Management in Hospitals
+* project main site: http://www.snik.eu/
+* example resource: http://www.snik.eu/ontology/meta/Function
+
 #### 34 - Provincie Noord-Holland Data Lab
 * project main site: https://provincienh.github.io/
 * example resource: http://connecteddata.nl/begrip/Aardkundigmonument
