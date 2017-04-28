@@ -1,3 +1,11 @@
+#### 37 - Ministero per i Beni e le Attività Culturali (Ministry of Culture) - Italy
+* project main site: http://dati.beniculturali.it
+* example resource: http://dati.beniculturali.it/lodview/mibact/eventi/resource/Event/125713
+
+#### 36 - National Rural Network - Italy
+* project main site: http://www.reterurale.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/15597
+* example resource: http://www.reterurale.it/opendata/data-rrn/catalog/organization/rrn/html
+
 #### 35 - Universität Leipzig - Semantic Network of Information Management in Hospitals
 * project main site: http://www.snik.eu/
 * example resource: http://www.snik.eu/ontology/meta/Function
