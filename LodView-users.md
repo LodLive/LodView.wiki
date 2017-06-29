@@ -1,38 +1,34 @@
-#### 37 - Ministero per i Beni e le Attività Culturali (Ministry of Culture) - Italy
+#### 36 - Ministero per i Beni e le Attività Culturali (Ministry of Culture) - Italy
 * project main site: http://dati.beniculturali.it
 * example resource: http://dati.beniculturali.it/lodview/mibact/eventi/resource/Event/125713
 
-#### 36 - National Rural Network - Italy
+#### 35 - National Rural Network - Italy
 * project main site: http://www.reterurale.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/15597
 * example resource: http://www.reterurale.it/opendata/data-rrn/catalog/organization/rrn/html
 
-#### 35 - Universität Leipzig - Semantic Network of Information Management in Hospitals
+#### 34 - Universität Leipzig - Semantic Network of Information Management in Hospitals
 * project main site: http://www.snik.eu/
 * example resource: http://www.snik.eu/ontology/meta/Function
 
-#### 34 - Provincie Noord-Holland Data Lab
+#### 33 - Provincie Noord-Holland Data Lab
 * project main site: https://provincienh.github.io/
 * example resource: http://connecteddata.nl/begrip/Aardkundigmonument
 
-#### 33 - AKSW Research Group @ University of Leipzig
+#### 32 - AKSW Research Group @ University of Leipzig
 * project main site: http://aksw.org
 * example resource: http://us.patents.aksw.org/lodview/07939221
 
-#### 32 - 101innovations - Innovations in Scholarly Communication
+#### 31 - 101innovations - Innovations in Scholarly Communication
 * project main site: https://101innovations.wordpress.com
 * example resource: http://101innovations.tech/400-plus-tools/research-phase/9 
 
-#### 31 - Italian Constitutional Court
+#### 30 - Italian Constitutional Court
 * project main site: http://dati.cortecostituzionale.it
 * example resource: http://dati.cortecostituzionale.it/ontology/Seduta/C20140212 
 
-#### 30 - ContrattiPubblici.org - Il motore di ricerca dei contratti pubblici italiani.
+#### 29 - ContrattiPubblici.org - Il motore di ricerca dei contratti pubblici italiani.
 * project main site: http://contrattiPubblici.org
 * example resource: https://contrattipubblici.org/lodview/contracts/XCE166BB3E
-
-#### 29 - Corago LOD - Repertorio e archivio di libretti del melodramma italiano dal 1600 al 1900
-* project main site: http://corago.unibo.it
-* example resource: http://www.disit.org/corago/resource/BRANI/0000501673
 
 #### 28 - Villa I Tatti - The Harvard University Center for Italian Renaissance Studies
 * project main site: http://data.itatti.harvard.edu/resource/Help:Start
