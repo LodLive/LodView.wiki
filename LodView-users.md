@@ -1,3 +1,19 @@
+#### 40 - LinkedSaeima - The Data of the Corpus of the Saeima
+* project main site: http://dati.saeima.korpuss.lv/
+* example http://dati.saeima.korpuss.lv/lodview/speech/2000_02_10-seq2.html
+
+#### 39 - Huma-Num – Ethnomusicologie
+* project main site: http://sources-ethnomusicologie.huma-num.fr/
+* example resource: http://sources-ethnomusicologie.huma-num.fr/pub/cb37928498w
+
+#### 38 - MuVir – Museo virtuale delle banche in Italia
+* project main site: http://www.muvir.eu/
+* example resource: http://dati.muvir.eu/lodview/opere/resource/OP_c_CVAL_0013
+
+#### 37 - Muziek schatten
+* project main site: https://www.muziekschatten.nl/
+* example resource: http://data.muziekschatten.nl/som/0023f39f39a40b6c77242a841143f630
+
 #### 36 - Ministero per i Beni e le Attività Culturali (Ministry of Culture) - Italy
 * project main site: http://dati.beniculturali.it
 * example resource: http://dati.beniculturali.it/lodview/mibact/eventi/resource/Event/125713
