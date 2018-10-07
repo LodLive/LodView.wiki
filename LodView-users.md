@@ -1,3 +1,15 @@
+#### 43 - CulturaItalia
+* project main site: http://dati.culturaitalia.it/
+* example http://dati.culturaitalia.it/resource/e40/oai-culturaitalia-it-museiditalia-mus_10846
+
+#### 42 - Ministero delle Infrastrutture e dei Trasporti (Italy) - Banca Dati Operatori Economici
+* project main site: http://www.mit.gov.it/comunicazione/news/codice-appalti-banca-dati-nazionale-degli-operatori-economici/consultazione-line
+* example http://dati-bdoe.mit.gov.it/data/bdoe/OperatoreEconomico/04914190824
+
+#### 41 - COCOON  - COllections de COrpus Oraux Numériques
+* project main site: https://cocoon.huma-num.fr/exist/crdo/
+* example https://cocoon.huma-num.fr/pub/org_50%23org:Organization
+
 #### 40 - LinkedSaeima - The Data of the Corpus of the Saeima
 * project main site: http://dati.saeima.korpuss.lv/
 * example http://dati.saeima.korpuss.lv/lodview/speech/2000_02_10-seq2.html
