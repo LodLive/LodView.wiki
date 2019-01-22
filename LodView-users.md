@@ -1,3 +1,7 @@
+#### 44 - Portuguese Dbpedia Chapter
+* project main site: http://pt.dbpedia.org
+* example resource: http://pt.dbpedia.org/resource/Rio_de_Janeiro
+
 #### 43 - CulturaItalia
 * project main site: http://dati.culturaitalia.it/
 * example http://dati.culturaitalia.it/resource/e40/oai-culturaitalia-it-museiditalia-mus_10846
