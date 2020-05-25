@@ -1,3 +1,11 @@
+#### 46 - Apollon - environmental pollution analyzer
+* project main site: http://apollon-project.it/
+* example resource: http://data.apollon-project.it/resource/Observation_A1038200
+
+#### 45 - Ontologia Cultura Veneto
+* project main site: https://www.culturaveneto.it/it/footer/ontologia
+* example resource: http://daticultura.regione.veneto.it/lodview-onto/veneto/cbcv.html
+
 #### 44 - Portuguese Dbpedia Chapter
 * project main site: http://pt.dbpedia.org
 * example resource: http://pt.dbpedia.org/resource/Rio_de_Janeiro
