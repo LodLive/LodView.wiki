@@ -1,3 +1,7 @@
+#### 47 - Czech Registry of Rights and Obligations
+* project main site: https://www.szrcr.cz/cs/registr-prav-a-povinnosti
+* example resource: https://rpp-opendata.egon.gov.cz/odrpp/zdroj/orgán-veřejné-moci/00006947
+
 #### 46 - Apollon - environmental pollution analyzer
 * project main site: http://apollon-project.it/
 * example resource: http://data.apollon-project.it/resource/Observation_A1038200
