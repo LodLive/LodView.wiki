@@ -206,10 +206,10 @@
 * project main site: http://dati.senato.it
 * example resource: http://dati.camera.it/ocd/persona.rdf/pr2429
 
-#### 02 - Shoah Ontology, CDEC -  Foundation Contemporary Jewish Documentation Center
+#### 02 - Shoah Ontology, CDEC -  Foundation Contemporary Jewish Documentation Center (Italy)
 * project main site: http://cdec.opendams.org/indiceEN.html
 * example resource: http://cdec.opendams.org/lod/shoah/person/4919
 
-#### 01 - ReLoad project (Repository for Linked open archival data) 
+#### 01 - ReLoad project (Repository for Linked open archival data) (Italy)
 * project main site: http://labs.regesta.com/progettoReload/en/
 * example resource: http://lod.xdams.org/reload/oad/uod/IT-ACS-AS0002-0000001
