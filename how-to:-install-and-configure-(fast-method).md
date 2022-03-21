@@ -3,6 +3,10 @@
     cd LodView
     mvn compile war:war
 
+## run locally
+
+    mvn jetty:run
+
 ## deploy on tomcat
 suppose you have tomcat installed in */var/lib/tomcat7*
 
