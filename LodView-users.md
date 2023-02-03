@@ -1,3 +1,15 @@
+#### 57 - European Holocaust Research Infrastructure
+* project main site: https://portal.ehri-project.eu/
+* example resource: https://lod.ehri-project-test.eu/units/il-002798-4019707-10568978.html
+
+#### 56 - Creative Amsterdam: An E-Humanities Perspective (Netherlands)
+* project main site: https://www.create.humanities.uva.nl/
+* example resource: https://data.create.humanities.uva.nl/page/ecartico/
+
+#### 55 - Virtual Record Treasury of Ireland (Ireland)
+* project main site: https://virtualtreasury.ie/
+* example resource: https://kb.virtualtreasury.ie/lodview/person/OMalley_Gr%C3%A1inne_c17_dib_a6886.html
+
 #### 54 - HITO - A Health IT Ontology (Germany)
 * project main site: https://hitontology.eu/
 * example resource: http://hitontology.eu/ontology/NamedStudy8
@@ -199,11 +211,11 @@
 * example resource: http://community-dati-piemonte-it.nexacenter.org/id/musei/60/html
 
 #### 04 - Senate of the Republic (Italy)
-* project main site: http://dati.camera.it
+* project main site: http://dati.senato.it
 * example resource: http://dati.senato.it/commissione/0-1
 
 #### 03 - Italian Chamber of Deputies (Italy)
-* project main site: http://dati.senato.it
+* project main site: http://dati.camera.it
 * example resource: http://dati.camera.it/ocd/persona.rdf/pr2429
 
 #### 02 - Shoah Ontology, CDEC -  Foundation Contemporary Jewish Documentation Center (Italy)
