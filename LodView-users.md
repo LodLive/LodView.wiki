@@ -1,3 +1,23 @@
+#### 62 - Municipality of Florence (Italy)
+* project main site: https://opendata.comune.fi.it/content/linked-open-data
+* example resource: https://linkedopendata.comune.fi.it/lodview/Dataset/7392_Lapidi_della_Resistenza.html
+
+#### 61 - Intesa Sanpaolo (Italy)
+* project main site: www.intesasanpaolo.com
+* example resource: https://dati-asisp.intesasanpaolo.com/lod/resource/AuthorshipAttribution/IT-PF-FT001-011816-4_autn.html
+
+#### 60 - Virtual Record Treasury of Ireland (Ireland)
+* project main site: https://kb.virtualtreasury.ie/lodview/
+* example resource: https://kb.virtualtreasury.ie/lodview/person/Beckett_Samuel-Barclay_c20_dib_a0533.html
+
+#### 59 - NAKALA project (France)
+* project main site: https://nakala.fr/
+* example resource: https://www.nakala.fr/pub/ProvidedCHO/10.34847/nkl.9d608s28
+
+#### 58 - Livestock Environment Opendata (Italy)
+* project main site: https://opendata.leo-italy.eu/portale/home
+* example resource: https://opendata.leo-italy.eu/lodview/data/value/10.37-0.html
+
 #### 57 - European Holocaust Research Infrastructure
 * project main site: https://portal.ehri-project.eu/
 * example resource: https://lod.ehri-project-test.eu/units/il-002798-4019707-10568978.html
